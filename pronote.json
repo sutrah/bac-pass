@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T00:34:51+00:00",
+ "mis_a_jour": "2026-11-28T22:31:19+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -222,6 +222,18 @@
    "date": "2026-12-01",
    "matiere": "SCIENCES VIE & TERRE",
    "texte": "Révision chapitres 2 et 3 pour devoir type 1",
+   "fait": false
+  },
+  {
+   "date": "2026-12-04",
+   "matiere": "THEATRE",
+   "texte": "Intervention de la danseuse Delphine Thhisselin: prévoir une tenue confortable.",
+   "fait": false
+  },
+  {
+   "date": "2026-12-04",
+   "matiere": "THEATRE",
+   "texte": "Intervention de la danseuse Delphine Thhisselin: prévoir une tenue confortable.",
    "fait": false
   },
   {
