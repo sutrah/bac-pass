@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T22:31:19+00:00",
+ "mis_a_jour": "2026-11-29T15:41:37+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -234,6 +234,12 @@
    "date": "2026-12-04",
    "matiere": "THEATRE",
    "texte": "Intervention de la danseuse Delphine Thhisselin: prévoir une tenue confortable.",
+   "fait": false
+  },
+  {
+   "date": "2026-12-07",
+   "matiere": "PHILOSOPHIE",
+   "texte": "Préparer un des sujets suivants : 1. Une vie réussie est-elle une vie de plaisirs ? 2. Le bonheur doit-il quelque chose à la chance ?",
    "fait": false
   },
   {
