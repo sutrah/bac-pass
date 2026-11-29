@@ -46,5 +46,5 @@ jobs:
           echo "SFTP refusé, tentative en FTP classique..."
           lftp --env-password -u "$FTP_USERNAME" "ftp://$HOST" -e "
             set ftp:ssl-allow no; set net:max-retries 2; set net:timeout 20;
-            cd games/bac-pass && put dashboard.html && put pronote.json && cls -l; bye"
+            cd games/bac-pass && put dashboard.html && put pronote.json && cls -l || exit 1; bye"
           echo "Déployé en FTP."
