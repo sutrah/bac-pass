@@ -25,16 +25,26 @@ jobs:
         with:
           ref: main  # après un sync : la version que le bot vient de pousser
 
-      # SFTP (port 22) : le serveur OVH refuse le FTPS explicite ("500 This security scheme
-      # is not implemented"), ce qui faisait échouer tous les déploiements. Mêmes identifiants.
-      - name: Déployer dashboard.html et pronote.json sur l'hébergement OVH (SFTP)
+      # OVH refuse le FTPS explicite ("500 This security scheme is not implemented") et le
+      # SFTP refuse le mot de passe ("Permission denied") quand le SSH n'est pas activé pour
+      # l'utilisateur FTP (option non disponible sur toutes les offres). On tente donc le SFTP,
+      # puis on se rabat sur le FTP classique (port 21), toujours ouvert chez OVH.
+      - name: Déployer dashboard.html et pronote.json sur l'hébergement OVH
         env:
           SSHPASS: ${{ secrets.FTP_PASSWORD }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
         run: |
           HOST=ftp.cluster026.hosting.ovh.net
-          command -v sshpass >/dev/null || sudo apt-get install -y -q sshpass
-          mkdir -p ~/.ssh && ssh-keyscan -T 20 "$HOST" >> ~/.ssh/known_hosts
-          printf 'put dashboard.html\nput pronote.json\nls -l\n' |
-            sshpass -e sftp -o PreferredAuthentications=password -o PubkeyAuthentication=no \
-              -b - "$FTP_USERNAME@$HOST:games/bac-pass"
+          sudo apt-get install -y -q sshpass lftp >/dev/null
+          mkdir -p ~/.ssh && ssh-keyscan -T 20 "$HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          if printf 'put dashboard.html\nput pronote.json\n' |
+               sshpass -e sftp -o PreferredAuthentications=password -o PubkeyAuthentication=no \
+                 -b - "$FTP_USERNAME@$HOST:games/bac-pass"; then
+            echo "Déployé en SFTP."; exit 0
+          fi
+          echo "SFTP refusé, tentative en FTP classique..."
+          lftp --env-password -u "$FTP_USERNAME" "ftp://$HOST" -e "
+            set ftp:ssl-allow no; set net:max-retries 2; set net:timeout 20;
+            cd games/bac-pass && put dashboard.html && put pronote.json && cls -l; bye"
+          echo "Déployé en FTP."
