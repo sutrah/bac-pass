@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-02T08:04:55+00:00",
+ "mis_a_jour": "2026-12-03T10:21:27+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -247,6 +247,12 @@
   },
   {
    "date": "2026-12-03",
+   "matiere": "HISTOIRE-GEOGRAPHIE",
+   "texte": "l'intervention de Nathan Jousni est prévue le 10 décembre et non ce jeudi 3 décembre comme je l'ai annoncé par erreur. avoir le matériel pour les 2 heures de géo de ce jeudi ( manuel + cours )",
+   "fait": false
+  },
+  {
+   "date": "2026-12-03",
    "matiere": "PHYSIQUE-CHIMIE",
    "texte": "faire l'exercice 30 p 363 (si ce n'est pas déjà fait) Répondre aux \"Questions possibles \"du cas n°2 , ci-jointes ,(plusieurs méthodes sont parfois envisageables ) + faire la suite du cas n°2+ exercice",
    "fait": false
@@ -289,14 +295,22 @@
    "matiere": "ENSEIGN.SCIENTIFIQUE"
   },
   {
+   "date": "2026-12-07T14:00",
+   "matiere": "ED.PHYSIQUE & SPORT."
+  },
+  {
    "date": "2026-12-10T14:00",
    "matiere": "HISTOIRE-GEOGRAPHIE"
+  },
+  {
+   "date": "2026-12-15T08:00",
+   "matiere": "SCIENCES VIE & TERRE"
   }
  ],
  "vie_scolaire": {
   "absences": 13,
   "absences_non_justifiees": 2,
   "heures_absence": 75.0,
-  "retards": 4
+  "retards": 5
  }
 }
