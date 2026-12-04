@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-03T10:21:27+00:00",
+ "mis_a_jour": "2026-12-04T07:11:49+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -30,6 +30,18 @@
    },
    "nb_notes": 1,
    "annuelle": 15.0
+  },
+  "ENS. MORAL & CIVIQUE": {
+   "periodes": {
+    "Semestre 1": {
+     "eleve": 17.5,
+     "classe": 16.84,
+     "min": 12.0,
+     "max": 20.0
+    }
+   },
+   "nb_notes": 1,
+   "annuelle": 17.5
   },
   "HISTOIRE-GEOGRAPHIE": {
    "periodes": {
@@ -99,11 +111,22 @@
  ],
  "moyenne_generale": {
   "Semestre 1": {
-   "eleve": 11.88,
-   "classe": 14.64
+   "eleve": 12.68,
+   "classe": 14.9
   }
  },
  "notes_recentes": [
+  {
+   "date": "2026-12-01",
+   "matiere": "ENS. MORAL & CIVIQUE",
+   "note": 17.5,
+   "brut": null,
+   "sur": 20.0,
+   "coeff": 1.0,
+   "classe": 16.84,
+   "min": 12.0,
+   "max": 20.0
+  },
   {
    "date": "2026-11-30",
    "matiere": "PHYSIQUE-CHIMIE",
@@ -224,37 +247,14 @@
    "classe": 17.19,
    "min": 15.0,
    "max": 19.0
-  },
-  {
-   "date": "2026-09-11",
-   "matiere": "PHYSIQUE-CHIMIE",
-   "note": 6.75,
-   "brut": null,
-   "sur": 10.0,
-   "coeff": 0.5,
-   "classe": 8.9,
-   "min": 6.5,
-   "max": 10.0
   }
  ],
  "bac_blanc": {},
  "devoirs": [
   {
-   "date": "2026-12-03",
-   "matiere": "HISTOIRE-GEOGRAPHIE",
-   "texte": "q1 et q2. p.213 + carte de l'Europe",
-   "fait": false
-  },
-  {
-   "date": "2026-12-03",
-   "matiere": "HISTOIRE-GEOGRAPHIE",
-   "texte": "l'intervention de Nathan Jousni est prévue le 10 décembre et non ce jeudi 3 décembre comme je l'ai annoncé par erreur. avoir le matériel pour les 2 heures de géo de ce jeudi ( manuel + cours )",
-   "fait": false
-  },
-  {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "matiere": "PHYSIQUE-CHIMIE",
-   "texte": "faire l'exercice 30 p 363 (si ce n'est pas déjà fait) Répondre aux \"Questions possibles \"du cas n°2 , ci-jointes ,(plusieurs méthodes sont parfois envisageables ) + faire la suite du cas n°2+ exercice",
+   "texte": "Apporter la blouse",
    "fait": false
   },
   {
@@ -273,6 +273,18 @@
    "date": "2026-12-07",
    "matiere": "PHILOSOPHIE",
    "texte": "Préparer un des sujets suivants : 1. Une vie réussie est-elle une vie de plaisirs ? 2. Le bonheur doit-il quelque chose à la chance ?",
+   "fait": false
+  },
+  {
+   "date": "2026-12-08",
+   "matiere": "HISTOIRE-GEOGRAPHIE",
+   "texte": "compléter et terminer la carte mentale sur la puissance française de la page 167 à l'aide du manuel",
+   "fait": false
+  },
+  {
+   "date": "2026-12-08",
+   "matiere": "PHYSIQUE-CHIMIE",
+   "texte": "Pour s'entraîner sur le mouvement d'une particule dans un champ électrique :Travailler en autonomie l'exercice 19 p 359, puis faire le cas n°3 . Si vous avez le temps : Ex 43 et ex 50 p 369 (et le 54 ",
    "fait": false
   },
   {
