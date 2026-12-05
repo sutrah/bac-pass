@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-04T07:11:49+00:00",
+ "mis_a_jour": "2026-12-05T15:46:12+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -90,6 +90,18 @@
    },
    "nb_notes": 3,
    "annuelle": 11.88
+  },
+  "THEATRE": {
+   "periodes": {
+    "Semestre 1": {
+     "eleve": 20.0,
+     "classe": 18.47,
+     "min": 14.0,
+     "max": 20.0
+    }
+   },
+   "nb_notes": 1,
+   "annuelle": 20.0
   }
  },
  "matieres_suivies": [
@@ -101,7 +113,6 @@
   "ENS. MORAL & CIVIQUE",
   "ENSEIGN.SCIENTIFIQUE",
   "HISTOIRE-GEOGRAPHIE",
-  "Hors établissement",
   "Matière non désignée",
   "PHILOSOPHIE",
   "PHYSIQUE-CHIMIE",
@@ -111,8 +122,8 @@
  ],
  "moyenne_generale": {
   "Semestre 1": {
-   "eleve": 12.68,
-   "classe": 14.9
+   "eleve": 13.6,
+   "classe": 14.94
   }
  },
  "notes_recentes": [
@@ -147,6 +158,17 @@
    "coeff": 2.0,
    "classe": 12.33,
    "min": 0.0,
+   "max": 20.0
+  },
+  {
+   "date": "2026-11-27",
+   "matiere": "THEATRE",
+   "note": 20.0,
+   "brut": null,
+   "sur": 20.0,
+   "coeff": 1.0,
+   "classe": 18.47,
+   "min": 14.0,
    "max": 20.0
   },
   {
@@ -236,39 +258,10 @@
    "classe": 7.42,
    "min": 4.0,
    "max": 10.0
-  },
-  {
-   "date": "2026-09-15",
-   "matiere": "ANGLAIS LV1 > expression écrite",
-   "note": 16.0,
-   "brut": null,
-   "sur": 20.0,
-   "coeff": 0.5,
-   "classe": 17.19,
-   "min": 15.0,
-   "max": 19.0
   }
  ],
  "bac_blanc": {},
  "devoirs": [
-  {
-   "date": "2026-12-04",
-   "matiere": "PHYSIQUE-CHIMIE",
-   "texte": "Apporter la blouse",
-   "fait": false
-  },
-  {
-   "date": "2026-12-04",
-   "matiere": "THEATRE",
-   "texte": "Intervention de la danseuse Delphine Thhisselin: prévoir une tenue confortable.",
-   "fait": false
-  },
-  {
-   "date": "2026-12-04",
-   "matiere": "THEATRE",
-   "texte": "Intervention de la danseuse Delphine Thhisselin: prévoir une tenue confortable.",
-   "fait": false
-  },
   {
    "date": "2026-12-07",
    "matiere": "PHILOSOPHIE",
