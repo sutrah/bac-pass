@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T15:46:12+00:00",
+ "mis_a_jour": "2026-12-07T19:54:16+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -43,11 +43,23 @@
    "nb_notes": 1,
    "annuelle": 17.5
   },
+  "ENSEIGN.SCIENTIFIQUE": {
+   "periodes": {
+    "Semestre 1": {
+     "eleve": 14.0,
+     "classe": 14.15,
+     "min": 8.5,
+     "max": 19.5
+    }
+   },
+   "nb_notes": 1,
+   "annuelle": 14.0
+  },
   "HISTOIRE-GEOGRAPHIE": {
    "periodes": {
     "Semestre 1": {
      "eleve": 15.0,
-     "classe": 14.37,
+     "classe": 14.44,
      "min": 8.0,
      "max": 20.0
     }
@@ -122,8 +134,8 @@
  ],
  "moyenne_generale": {
   "Semestre 1": {
-   "eleve": 13.6,
-   "classe": 14.94
+   "eleve": 13.64,
+   "classe": 14.91
   }
  },
  "notes_recentes": [
@@ -181,6 +193,17 @@
    "classe": 4.85,
    "min": 2.25,
    "max": 8.75
+  },
+  {
+   "date": "2026-11-16",
+   "matiere": "ENSEIGN.SCIENTIFIQUE",
+   "note": 14.0,
+   "brut": null,
+   "sur": 20.0,
+   "coeff": 1.0,
+   "classe": 14.15,
+   "min": 8.5,
+   "max": 19.5
   },
   {
    "date": "2026-11-10",
@@ -247,17 +270,6 @@
    "classe": 5.54,
    "min": 1.5,
    "max": 7.5
-  },
-  {
-   "date": "2026-09-23",
-   "matiere": "PHYSIQUE-CHIMIE",
-   "note": 4.0,
-   "brut": null,
-   "sur": 10.0,
-   "coeff": 0.5,
-   "classe": 7.42,
-   "min": 4.0,
-   "max": 10.0
   }
  ],
  "bac_blanc": {},
@@ -291,9 +303,26 @@
    "matiere": "Matière non désignée",
    "texte": "Révision pour QCM",
    "fait": false
+  },
+  {
+   "date": "2026-12-10",
+   "matiere": "PHYSIQUE-CHIMIE",
+   "texte": "Un DS d'une heure aura lieu sur les chapitres de mécanique du point (CH4,CH5,CH5bis)",
+   "fait": false
+  },
+  {
+   "date": "2026-12-10",
+   "matiere": "VIE DE CLASSE",
+   "texte": "Penser à rapporter la fiche complétée sur le projet d'orientation (ci -jointe au cahier de texte )",
+   "fait": false
   }
  ],
- "controles": [],
+ "controles": [
+  {
+   "date": "2026-12-07T16:00",
+   "matiere": "PHILOSOPHIE"
+  }
+ ],
  "cours_annules": [
   {
    "date": "2026-12-07T11:00",
@@ -316,6 +345,6 @@
   "absences": 13,
   "absences_non_justifiees": 2,
   "heures_absence": 75.0,
-  "retards": 5
+  "retards": 6
  }
 }
