@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-08T06:47:17+00:00",
+ "mis_a_jour": "2026-12-08T19:36:43+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -278,7 +278,7 @@
    "date": "2026-12-08",
    "matiere": "HISTOIRE-GEOGRAPHIE",
    "texte": "compléter et terminer la carte mentale sur la puissance française de la page 167 à l'aide du manuel",
-   "fait": false
+   "fait": true
   },
   {
    "date": "2026-12-08",
@@ -288,6 +288,18 @@
   },
   {
    "date": "2026-12-09",
+   "matiere": "CHINOIS LV2",
+   "texte": "p142-1 répondre aux questions dans le cahier avec l'audio en pièce jointe",
+   "fait": false
+  },
+  {
+   "date": "2026-12-09",
+   "matiere": "CHINOIS LV2",
+   "texte": "réviser les nouveaux vocabulaires p145 : activités 1- p142, savoir ceux à l'oral et ceux à l'écrit",
+   "fait": false
+  },
+  {
+   "date": "2026-12-09",
    "matiere": "Matière non désignée",
    "texte": "Révision pour QCM",
    "fait": false
@@ -296,6 +308,12 @@
    "date": "2026-12-09",
    "matiere": "Matière non désignée",
    "texte": "Révision pour QCM",
+   "fait": false
+  },
+  {
+   "date": "2026-12-10",
+   "matiere": "HISTOIRE-GEOGRAPHIE",
+   "texte": "apporter le matériel pour réaliser une carte ( crayons de bois..)",
    "fait": false
   },
   {
@@ -308,6 +326,30 @@
    "date": "2026-12-10",
    "matiere": "VIE DE CLASSE",
    "texte": "Penser à rapporter la fiche complétée sur le projet d'orientation (ci -jointe au cahier de texte )",
+   "fait": false
+  },
+  {
+   "date": "2026-12-11",
+   "matiere": "PHYSIQUE-CHIMIE",
+   "texte": "Apporter la blouse",
+   "fait": false
+  },
+  {
+   "date": "2026-12-14",
+   "matiere": "ENSEIGN.SCIENTIFIQUE",
+   "texte": "PHY: TP cellule photovoltaïque: chercher les réponses aux dernières questions.",
+   "fait": false
+  },
+  {
+   "date": "2026-12-15",
+   "matiere": "PHYSIQUE-CHIMIE",
+   "texte": "Sur le champ électrique : Faire les exercices 43 et 50 p 363",
+   "fait": false
+  },
+  {
+   "date": "2026-12-16",
+   "matiere": "CHINOIS LV2",
+   "texte": "Contrôle HSK 1 : les 2 pages, il faut savoir écrire en pinyin et traductions",
    "fait": false
   }
  ],
