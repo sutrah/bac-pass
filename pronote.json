@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-07T19:54:16+00:00",
+ "mis_a_jour": "2026-12-08T06:47:17+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -275,12 +275,6 @@
  "bac_blanc": {},
  "devoirs": [
   {
-   "date": "2026-12-07",
-   "matiere": "PHILOSOPHIE",
-   "texte": "Préparer un des sujets suivants : 1. Une vie réussie est-elle une vie de plaisirs ? 2. Le bonheur doit-il quelque chose à la chance ?",
-   "fait": false
-  },
-  {
    "date": "2026-12-08",
    "matiere": "HISTOIRE-GEOGRAPHIE",
    "texte": "compléter et terminer la carte mentale sur la puissance française de la page 167 à l'aide du manuel",
@@ -317,21 +311,8 @@
    "fait": false
   }
  ],
- "controles": [
-  {
-   "date": "2026-12-07T16:00",
-   "matiere": "PHILOSOPHIE"
-  }
- ],
+ "controles": [],
  "cours_annules": [
-  {
-   "date": "2026-12-07T11:00",
-   "matiere": "ENSEIGN.SCIENTIFIQUE"
-  },
-  {
-   "date": "2026-12-07T14:00",
-   "matiere": "ED.PHYSIQUE & SPORT."
-  },
   {
    "date": "2026-12-10T14:00",
    "matiere": "HISTOIRE-GEOGRAPHIE"
