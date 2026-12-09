@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-08T19:36:43+00:00",
+ "mis_a_jour": "2026-12-09T04:52:38+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -274,18 +274,6 @@
  ],
  "bac_blanc": {},
  "devoirs": [
-  {
-   "date": "2026-12-08",
-   "matiere": "HISTOIRE-GEOGRAPHIE",
-   "texte": "compléter et terminer la carte mentale sur la puissance française de la page 167 à l'aide du manuel",
-   "fait": true
-  },
-  {
-   "date": "2026-12-08",
-   "matiere": "PHYSIQUE-CHIMIE",
-   "texte": "Pour s'entraîner sur le mouvement d'une particule dans un champ électrique :Travailler en autonomie l'exercice 19 p 359, puis faire le cas n°3 . Si vous avez le temps : Ex 43 et ex 50 p 369 (et le 54 ",
-   "fait": false
-  },
   {
    "date": "2026-12-09",
    "matiere": "CHINOIS LV2",
