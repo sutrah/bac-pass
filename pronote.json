@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-09T04:52:38+00:00",
+ "mis_a_jour": "2026-12-09T21:20:44+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -47,7 +47,7 @@
    "periodes": {
     "Semestre 1": {
      "eleve": 14.0,
-     "classe": 14.15,
+     "classe": 14.24,
      "min": 8.5,
      "max": 19.5
     }
@@ -135,7 +135,7 @@
  "moyenne_generale": {
   "Semestre 1": {
    "eleve": 13.64,
-   "classe": 14.91
+   "classe": 14.92
   }
  },
  "notes_recentes": [
@@ -201,7 +201,7 @@
    "brut": null,
    "sur": 20.0,
    "coeff": 1.0,
-   "classe": 14.15,
+   "classe": 14.24,
    "min": 8.5,
    "max": 19.5
   },
@@ -312,6 +312,12 @@
   },
   {
    "date": "2026-12-10",
+   "matiere": "SCIENCES VIE & TERRE",
+   "texte": "Apporter la blouse",
+   "fait": false
+  },
+  {
+   "date": "2026-12-10",
    "matiere": "VIE DE CLASSE",
    "texte": "Penser à rapporter la fiche complétée sur le projet d'orientation (ci -jointe au cahier de texte )",
    "fait": false
@@ -326,6 +332,24 @@
    "date": "2026-12-14",
    "matiere": "ENSEIGN.SCIENTIFIQUE",
    "texte": "PHY: TP cellule photovoltaïque: chercher les réponses aux dernières questions.",
+   "fait": false
+  },
+  {
+   "date": "2026-12-14",
+   "matiere": "ENSEIGN.SCIENTIFIQUE",
+   "texte": "faire les exercices 17 et 18.",
+   "fait": false
+  },
+  {
+   "date": "2026-12-14",
+   "matiere": "ENSEIGN.SCIENTIFIQUE",
+   "texte": "essayer de répondre aux question du cours à partir de Q3",
+   "fait": false
+  },
+  {
+   "date": "2026-12-15",
+   "matiere": "CHINOIS LV2",
+   "texte": "p143, lecture texte gauche , traduire dans le cahier",
    "fait": false
   },
   {
@@ -356,6 +380,6 @@
   "absences": 13,
   "absences_non_justifiees": 2,
   "heures_absence": 75.0,
-  "retards": 6
+  "retards": 7
  }
 }
