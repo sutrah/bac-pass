@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-11T03:37:11+00:00",
+ "mis_a_jour": "2026-12-11T23:43:34+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -94,14 +94,14 @@
   "SCIENCES VIE & TERRE": {
    "periodes": {
     "Semestre 1": {
-     "eleve": 11.88,
-     "classe": 12.42,
-     "min": 3.0,
-     "max": 15.63
+     "eleve": 12.86,
+     "classe": 13.03,
+     "min": 5.33,
+     "max": 15.71
     }
    },
    "nb_notes": 3,
-   "annuelle": 11.88
+   "annuelle": 12.86
   },
   "THEATRE": {
    "periodes": {
@@ -134,8 +134,8 @@
  ],
  "moyenne_generale": {
   "Semestre 1": {
-   "eleve": 13.47,
-   "classe": 14.9
+   "eleve": 13.58,
+   "classe": 14.92
   }
  },
  "notes_recentes": [
@@ -219,13 +219,13 @@
   {
    "date": "2026-11-10",
    "matiere": "SCIENCES VIE & TERRE",
-   "note": null,
-   "brut": "NonRendu",
+   "note": 8.0,
+   "brut": null,
    "sur": 10.0,
    "coeff": 0.5,
-   "classe": null,
-   "min": null,
-   "max": null
+   "classe": 7.35,
+   "min": 3.0,
+   "max": 9.0
   },
   {
    "date": "2026-11-04",
@@ -321,6 +321,12 @@
    "matiere": "CHINOIS LV2",
    "texte": "Contrôle HSK 1 : les 2 pages, il faut savoir écrire en pinyin et traductions",
    "fait": false
+  },
+  {
+   "date": "2026-12-18",
+   "matiere": "THEATRE",
+   "texte": "Savoir parfaitement le texte de la pièce.",
+   "fait": false
   }
  ],
  "controles": [],
@@ -331,8 +337,8 @@
   }
  ],
  "vie_scolaire": {
-  "absences": 13,
-  "absences_non_justifiees": 2,
+  "absences": 14,
+  "absences_non_justifiees": 0,
   "heures_absence": 75.0,
   "retards": 7
  }
