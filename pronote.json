@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-10T09:47:54+00:00",
+ "mis_a_jour": "2026-12-11T03:37:11+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -275,30 +275,6 @@
  "bac_blanc": {},
  "devoirs": [
   {
-   "date": "2026-12-10",
-   "matiere": "HISTOIRE-GEOGRAPHIE",
-   "texte": "apporter le matériel pour réaliser une carte ( crayons de bois..)",
-   "fait": false
-  },
-  {
-   "date": "2026-12-10",
-   "matiere": "PHYSIQUE-CHIMIE",
-   "texte": "Un DS d'une heure aura lieu sur les chapitres de mécanique du point (CH4,CH5,CH5bis)",
-   "fait": false
-  },
-  {
-   "date": "2026-12-10",
-   "matiere": "SCIENCES VIE & TERRE",
-   "texte": "Apporter la blouse",
-   "fait": false
-  },
-  {
-   "date": "2026-12-10",
-   "matiere": "VIE DE CLASSE",
-   "texte": "Penser à rapporter la fiche complétée sur le projet d'orientation (ci -jointe au cahier de texte )",
-   "fait": false
-  },
-  {
    "date": "2026-12-11",
    "matiere": "PHYSIQUE-CHIMIE",
    "texte": "Apporter la blouse",
@@ -330,6 +306,12 @@
   },
   {
    "date": "2026-12-15",
+   "matiere": "HISTOIRE-GEOGRAPHIE",
+   "texte": "avoir le manuel d'histoire",
+   "fait": false
+  },
+  {
+   "date": "2026-12-15",
    "matiere": "PHYSIQUE-CHIMIE",
    "texte": "Sur le champ électrique : Faire les exercices 43 et 50 p 363",
    "fait": false
@@ -343,10 +325,6 @@
  ],
  "controles": [],
  "cours_annules": [
-  {
-   "date": "2026-12-10T14:00",
-   "matiere": "HISTOIRE-GEOGRAPHIE"
-  },
   {
    "date": "2026-12-15T08:00",
    "matiere": "SCIENCES VIE & TERRE"
