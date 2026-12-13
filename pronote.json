@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T22:28:15+00:00",
+ "mis_a_jour": "2026-12-13T21:55:28+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -107,7 +107,7 @@
    "periodes": {
     "Semestre 1": {
      "eleve": 20.0,
-     "classe": 18.47,
+     "classe": 18.35,
      "min": 14.0,
      "max": 20.0
     }
@@ -135,7 +135,7 @@
  "moyenne_generale": {
   "Semestre 1": {
    "eleve": 13.58,
-   "classe": 14.92
+   "classe": 14.93
   }
  },
  "notes_recentes": [
@@ -179,7 +179,7 @@
    "brut": null,
    "sur": 20.0,
    "coeff": 1.0,
-   "classe": 18.47,
+   "classe": 18.35,
    "min": 14.0,
    "max": 20.0
   },
