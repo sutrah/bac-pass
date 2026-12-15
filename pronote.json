@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-15T02:09:20+00:00",
+ "mis_a_jour": "2026-12-15T11:37:15+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -135,7 +135,7 @@
  "moyenne_generale": {
   "Semestre 1": {
    "eleve": 13.58,
-   "classe": 14.91
+   "classe": 14.93
   }
  },
  "notes_recentes": [
@@ -305,6 +305,12 @@
    "fait": false
   },
   {
+   "date": "2026-12-17",
+   "matiere": "SCIENCES VIE & TERRE",
+   "texte": "Apporter la blouse",
+   "fait": false
+  },
+  {
    "date": "2026-12-18",
    "matiere": "THEATRE",
    "texte": "Savoir parfaitement le texte de la pièce.",
@@ -324,9 +330,9 @@
   }
  ],
  "vie_scolaire": {
-  "absences": 14,
+  "absences": 15,
   "absences_non_justifiees": 0,
-  "heures_absence": 75.0,
+  "heures_absence": 84.0,
   "retards": 7
  }
 }
