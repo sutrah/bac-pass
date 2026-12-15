@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T21:55:28+00:00",
+ "mis_a_jour": "2026-12-15T02:09:20+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -135,7 +135,7 @@
  "moyenne_generale": {
   "Semestre 1": {
    "eleve": 13.58,
-   "classe": 14.93
+   "classe": 14.91
   }
  },
  "notes_recentes": [
@@ -275,24 +275,6 @@
  "bac_blanc": {},
  "devoirs": [
   {
-   "date": "2026-12-14",
-   "matiere": "ENSEIGN.SCIENTIFIQUE",
-   "texte": "PHY: TP cellule photovoltaïque: chercher les réponses aux dernières questions.",
-   "fait": false
-  },
-  {
-   "date": "2026-12-14",
-   "matiere": "ENSEIGN.SCIENTIFIQUE",
-   "texte": "faire les exercices 17 et 18.",
-   "fait": false
-  },
-  {
-   "date": "2026-12-14",
-   "matiere": "ENSEIGN.SCIENTIFIQUE",
-   "texte": "essayer de répondre aux question du cours à partir de Q3",
-   "fait": false
-  },
-  {
    "date": "2026-12-15",
    "matiere": "CHINOIS LV2",
    "texte": "p143, lecture texte gauche , traduire dans le cahier",
@@ -317,13 +299,24 @@
    "fait": false
   },
   {
+   "date": "2026-12-17",
+   "matiere": "PHYSIQUE-CHIMIE",
+   "texte": "Réviser la partie Mouvement d'une particule dans le champ électrique : si vous êtes d'accord , un contrôle d'environ 30 minutes aura lieu .",
+   "fait": false
+  },
+  {
    "date": "2026-12-18",
    "matiere": "THEATRE",
    "texte": "Savoir parfaitement le texte de la pièce.",
    "fait": false
   }
  ],
- "controles": [],
+ "controles": [
+  {
+   "date": "2026-12-17T16:00",
+   "matiere": "PHYSIQUE-CHIMIE"
+  }
+ ],
  "cours_annules": [
   {
    "date": "2026-12-15T08:00",
