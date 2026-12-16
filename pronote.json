@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-15T11:37:15+00:00",
+ "mis_a_jour": "2026-12-16T02:28:04+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -35,7 +35,7 @@
    "periodes": {
     "Semestre 1": {
      "eleve": 17.5,
-     "classe": 16.84,
+     "classe": 16.9,
      "min": 12.0,
      "max": 20.0
     }
@@ -135,7 +135,7 @@
  "moyenne_generale": {
   "Semestre 1": {
    "eleve": 13.58,
-   "classe": 14.93
+   "classe": 14.94
   }
  },
  "notes_recentes": [
@@ -146,7 +146,7 @@
    "brut": null,
    "sur": 20.0,
    "coeff": 1.0,
-   "classe": 16.84,
+   "classe": 16.9,
    "min": 12.0,
    "max": 20.0
   },
@@ -275,27 +275,21 @@
  "bac_blanc": {},
  "devoirs": [
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "matiere": "CHINOIS LV2",
-   "texte": "p143, lecture texte gauche , traduire dans le cahier",
-   "fait": false
-  },
-  {
-   "date": "2026-12-15",
-   "matiere": "HISTOIRE-GEOGRAPHIE",
-   "texte": "avoir le manuel d'histoire",
-   "fait": false
-  },
-  {
-   "date": "2026-12-15",
-   "matiere": "PHYSIQUE-CHIMIE",
-   "texte": "Sur le champ électrique : Faire les exercices 43 et 50 p 363",
+   "texte": "Contrôle HSK 1 : les 2 pages, il faut savoir écrire en pinyin et traductions",
    "fait": false
   },
   {
    "date": "2026-12-16",
    "matiere": "CHINOIS LV2",
-   "texte": "Contrôle HSK 1 : les 2 pages, il faut savoir écrire en pinyin et traductions",
+   "texte": "finir la traduction du 1e texte p143, puis écrivez dans votre cahier les avantages (en chinois) de ce type de voyage",
+   "fait": false
+  },
+  {
+   "date": "2026-12-17",
+   "matiere": "HISTOIRE-GEOGRAPHIE",
+   "texte": "répondre aux 3 questions notées à l'aide de vos notes et du manuel",
    "fait": false
   },
   {
@@ -323,12 +317,7 @@
    "matiere": "PHYSIQUE-CHIMIE"
   }
  ],
- "cours_annules": [
-  {
-   "date": "2026-12-15T08:00",
-   "matiere": "SCIENCES VIE & TERRE"
-  }
- ],
+ "cours_annules": [],
  "vie_scolaire": {
   "absences": 15,
   "absences_non_justifiees": 0,
