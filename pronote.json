@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-17T00:18:44+00:00",
+ "mis_a_jour": "2026-12-17T13:26:47+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -82,14 +82,14 @@
   "PHYSIQUE-CHIMIE": {
    "periodes": {
     "Semestre 1": {
-     "eleve": 7.38,
-     "classe": 12.76,
-     "min": 7.38,
-     "max": 19.13
+     "eleve": 7.96,
+     "classe": 12.81,
+     "min": 7.96,
+     "max": 19.08
     }
    },
-   "nb_notes": 5,
-   "annuelle": 7.38
+   "nb_notes": 6,
+   "annuelle": 7.96
   },
   "SCIENCES VIE & TERRE": {
    "periodes": {
@@ -134,11 +134,22 @@
  ],
  "moyenne_generale": {
   "Semestre 1": {
-   "eleve": 13.58,
-   "classe": 14.96
+   "eleve": 13.65,
+   "classe": 15.0
   }
  },
  "notes_recentes": [
+  {
+   "date": "2026-12-10",
+   "matiere": "PHYSIQUE-CHIMIE",
+   "note": 4.75,
+   "brut": null,
+   "sur": 9.0,
+   "coeff": 1.0,
+   "classe": 5.85,
+   "min": 1.9,
+   "max": 9.0
+  },
   {
    "date": "2026-12-01",
    "matiere": "ENS. MORAL & CIVIQUE",
@@ -259,17 +270,6 @@
    "classe": 8.95,
    "min": 4.75,
    "max": 15.0
-  },
-  {
-   "date": "2026-10-01",
-   "matiere": "HISTOIRE-GEOGRAPHIE",
-   "note": 15.0,
-   "brut": null,
-   "sur": 20.0,
-   "coeff": 2.0,
-   "classe": 14.36,
-   "min": 8.0,
-   "max": 20.0
   }
  ],
  "bac_blanc": {},
@@ -307,9 +307,9 @@
  ],
  "cours_annules": [],
  "vie_scolaire": {
-  "absences": 15,
-  "absences_non_justifiees": 0,
-  "heures_absence": 84.0,
+  "absences": 16,
+  "absences_non_justifiees": 1,
+  "heures_absence": 88.0,
   "retards": 7
  }
 }
