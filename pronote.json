@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-16T17:24:24+00:00",
+ "mis_a_jour": "2026-12-17T00:18:44+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -274,18 +274,6 @@
  ],
  "bac_blanc": {},
  "devoirs": [
-  {
-   "date": "2026-12-16",
-   "matiere": "CHINOIS LV2",
-   "texte": "Contrôle HSK 1 : les 2 pages, il faut savoir écrire en pinyin et traductions",
-   "fait": false
-  },
-  {
-   "date": "2026-12-16",
-   "matiere": "CHINOIS LV2",
-   "texte": "finir la traduction du 1e texte p143, puis écrivez dans votre cahier les avantages (en chinois) de ce type de voyage",
-   "fait": false
-  },
   {
    "date": "2026-12-17",
    "matiere": "HISTOIRE-GEOGRAPHIE",
