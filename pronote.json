@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-17T13:26:47+00:00",
+ "mis_a_jour": "2026-12-17T19:06:37+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -309,7 +309,7 @@
  "vie_scolaire": {
   "absences": 16,
   "absences_non_justifiees": 1,
-  "heures_absence": 88.0,
+  "heures_absence": 90.0,
   "retards": 7
  }
 }
