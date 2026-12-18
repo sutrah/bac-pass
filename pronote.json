@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-17T19:06:37+00:00",
+ "mis_a_jour": "2026-12-18T12:59:39+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -23,12 +23,12 @@
    "periodes": {
     "Semestre 1": {
      "eleve": 15.0,
-     "classe": 18.82,
+     "classe": 17.36,
      "min": 15.0,
-     "max": 20.0
+     "max": 19.2
     }
    },
-   "nb_notes": 1,
+   "nb_notes": 2,
    "annuelle": 15.0
   },
   "ENS. MORAL & CIVIQUE": {
@@ -135,7 +135,7 @@
  "moyenne_generale": {
   "Semestre 1": {
    "eleve": 13.65,
-   "classe": 15.0
+   "classe": 14.98
   }
  },
  "notes_recentes": [
@@ -160,6 +160,17 @@
    "classe": 16.9,
    "min": 12.0,
    "max": 20.0
+  },
+  {
+   "date": "2026-12-01",
+   "matiere": "CHINOIS LV2 > expression orale",
+   "note": 15.0,
+   "brut": null,
+   "sur": 20.0,
+   "coeff": 2.0,
+   "classe": 17.0,
+   "min": 14.0,
+   "max": 19.0
   },
   {
    "date": "2026-11-30",
@@ -259,39 +270,10 @@
    "classe": 9.64,
    "min": 8.0,
    "max": 11.0
-  },
-  {
-   "date": "2026-10-02",
-   "matiere": "PHYSIQUE-CHIMIE",
-   "note": 4.75,
-   "brut": null,
-   "sur": 15.0,
-   "coeff": 1.0,
-   "classe": 8.95,
-   "min": 4.75,
-   "max": 15.0
   }
  ],
  "bac_blanc": {},
  "devoirs": [
-  {
-   "date": "2026-12-17",
-   "matiere": "HISTOIRE-GEOGRAPHIE",
-   "texte": "répondre aux 3 questions notées à l'aide de vos notes et du manuel",
-   "fait": false
-  },
-  {
-   "date": "2026-12-17",
-   "matiere": "PHYSIQUE-CHIMIE",
-   "texte": "Réviser la partie Mouvement d'une particule dans le champ électrique : si vous êtes d'accord , un contrôle d'environ 30 minutes aura lieu .",
-   "fait": false
-  },
-  {
-   "date": "2026-12-17",
-   "matiere": "SCIENCES VIE & TERRE",
-   "texte": "Apporter la blouse",
-   "fait": false
-  },
   {
    "date": "2026-12-18",
    "matiere": "THEATRE",
@@ -299,12 +281,7 @@
    "fait": false
   }
  ],
- "controles": [
-  {
-   "date": "2026-12-17T16:00",
-   "matiere": "PHYSIQUE-CHIMIE"
-  }
- ],
+ "controles": [],
  "cours_annules": [],
  "vie_scolaire": {
   "absences": 16,
