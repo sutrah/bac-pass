@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-18T18:11:32+00:00",
+ "mis_a_jour": "2026-12-19T12:30:28+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -135,7 +135,7 @@
  "moyenne_generale": {
   "Semestre 1": {
    "eleve": 13.65,
-   "classe": 15.0
+   "classe": 14.97
   }
  },
  "notes_recentes": [
@@ -273,14 +273,7 @@
   }
  ],
  "bac_blanc": {},
- "devoirs": [
-  {
-   "date": "2026-12-18",
-   "matiere": "THEATRE",
-   "texte": "Savoir parfaitement le texte de la pièce.",
-   "fait": false
-  }
- ],
+ "devoirs": [],
  "controles": [],
  "cours_annules": [],
  "vie_scolaire": {
