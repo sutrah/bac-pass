@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T12:30:28+00:00",
+ "mis_a_jour": "2026-12-21T15:46:05+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -83,12 +83,12 @@
    "periodes": {
     "Semestre 1": {
      "eleve": 7.96,
-     "classe": 12.81,
+     "classe": 12.93,
      "min": 7.96,
-     "max": 19.08
+     "max": 19.35
     }
    },
-   "nb_notes": 6,
+   "nb_notes": 7,
    "annuelle": 7.96
   },
   "SCIENCES VIE & TERRE": {
@@ -135,10 +135,21 @@
  "moyenne_generale": {
   "Semestre 1": {
    "eleve": 13.65,
-   "classe": 14.97
+   "classe": 14.98
   }
  },
  "notes_recentes": [
+  {
+   "date": "2026-12-17",
+   "matiere": "PHYSIQUE-CHIMIE",
+   "note": null,
+   "brut": "Absent",
+   "sur": 5.0,
+   "coeff": 1.0,
+   "classe": 3.33,
+   "min": 1.75,
+   "max": 5.0
+  },
   {
    "date": "2026-12-10",
    "matiere": "PHYSIQUE-CHIMIE",
@@ -259,17 +270,6 @@
    "classe": 9.41,
    "min": 7.5,
    "max": 10.0
-  },
-  {
-   "date": "2026-10-12",
-   "matiere": "SCIENCES VIE & TERRE",
-   "note": 9.0,
-   "brut": null,
-   "sur": 12.0,
-   "coeff": 0.5,
-   "classe": 9.64,
-   "min": 8.0,
-   "max": 11.0
   }
  ],
  "bac_blanc": {},
