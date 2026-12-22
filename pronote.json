@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-21T15:46:05+00:00",
+ "mis_a_jour": "2026-12-22T14:20:06+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -273,7 +273,32 @@
   }
  ],
  "bac_blanc": {},
- "devoirs": [],
+ "devoirs": [
+  {
+   "date": "2027-01-05",
+   "matiere": "HISTOIRE-GEOGRAPHIE",
+   "texte": "carte à terminer avec légende et nomenclature",
+   "fait": false
+  },
+  {
+   "date": "2027-01-05",
+   "matiere": "HISTOIRE-GEOGRAPHIE",
+   "texte": "q.2 à q.4 p.105",
+   "fait": false
+  },
+  {
+   "date": "2027-01-05",
+   "matiere": "PHYSIQUE-CHIMIE",
+   "texte": "Sur le chapitre 6 ; Faire les exercices 27-29 p 134 ; Travailler la méthode des temps de demi-réaction en résolvant les applications 5 et 6 .Travailler les exercices 23 et 24 p 131 en autonomie car il",
+   "fait": false
+  },
+  {
+   "date": "2027-01-05",
+   "matiere": "SCIENCES VIE & TERRE",
+   "texte": "Révision chapitres 4 et 5 pour devoir",
+   "fait": false
+  }
+ ],
  "controles": [],
  "cours_annules": [],
  "vie_scolaire": {
