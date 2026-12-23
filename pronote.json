@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-22T14:20:06+00:00",
+ "mis_a_jour": "2026-12-23T01:28:23+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -135,7 +135,7 @@
  "moyenne_generale": {
   "Semestre 1": {
    "eleve": 13.65,
-   "classe": 14.98
+   "classe": 15.0
   }
  },
  "notes_recentes": [
