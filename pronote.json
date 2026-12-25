@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-23T01:28:23+00:00",
+ "mis_a_jour": "2026-12-25T00:21:31+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -296,6 +296,12 @@
    "date": "2027-01-05",
    "matiere": "SCIENCES VIE & TERRE",
    "texte": "Révision chapitres 4 et 5 pour devoir",
+   "fait": false
+  },
+  {
+   "date": "2027-01-08",
+   "matiere": "THEATRE",
+   "texte": "Prévoir une tenue confortable pour l'intervention de Delphine et bien revoir la danse travaillée avec elle.",
    "fait": false
   }
  ],
