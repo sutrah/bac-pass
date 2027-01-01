@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-29T15:13:05+00:00",
+ "mis_a_jour": "2027-01-01T15:08:44+00:00",
  "decoupage": "Semestre",
  "periode_en_cours": "Semestre 1",
  "periodes": [
@@ -308,6 +308,12 @@
    "date": "2027-01-08",
    "matiere": "THEATRE",
    "texte": "Prévoir une tenue confortable pour l'intervention de Delphine et bien revoir la danse travaillée avec elle.",
+   "fait": false
+  },
+  {
+   "date": "2027-01-15",
+   "matiere": "THEATRE",
+   "texte": "Connaître parfaitement le texte et bien revoir le jeu (et relire les notes prises en cours que je vous ai envoyées).",
    "fait": false
   }
  ],
